@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Nguyen Duc Thien",
+    "role": "Full Stack Software Engineer",
+    "tagline": "Passionate about building modern, creative software products that deliver real value and meaningful impact for users.",
+    "cta": "View Projects",
+    "ctaSecondary": "Contact Me",
+    "scrollHint": "Scroll down"
+  },
+  "about": {
+    "title": "About",
+    "subtitle": "Learn more about me",
+    "description": "I am a Full Stack Software Engineer passionate about technology, always exploring and learning new technologies. Especially interested in Java, JavaScript, Python, SQL, and React. Completed real-world projects with effective team collaboration experience. Eager to develop a career in the software industry.",
+    "birthday": "Birthday",
+    "age": "Age",
+    "location": "Location",
+    "education": "Education",
+    "degree": "IT Student - VTC Academy",
+    "cvDownload": "Download CV"
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "What I know",
+    "frontend": "Frontend Development",
+    "frontendDesc": "Building modern, responsive user interfaces with React, Next.js, Bootstrap and Flutter",
+    "backend": "Backend Development",
+    "backendDesc": "Developing APIs, data processing and server-side logic with Java, Python and Node.js",
+    "tools": "Tools & Others",
+    "toolsDesc": "Proficient with development and project management tools",
+    "techItems": {
+      "html": "HTML5",
+      "css": "CSS3 / Tailwind",
+      "js": "JavaScript",
+      "ts": "TypeScript",
+      "react": "React / Next.js",
+      "git": "Git / GitHub",
+      "node": "Node.js",
+      "db": "SQL / MySQL",
+      "figma": "Figma",
+      "vscode": "VS Code"
+    }
+  },
+  "projects": {
+    "title": "Projects",
+    "subtitle": "What I've built",
+    "viewLive": "Live Demo",
+    "viewSource": "Source Code",
+    "items": [
+      {
+        "name": "Hotel Booking Application",
+        "category": "C# Desktop Application",
+        "description": "Hotel room booking application using C# + Figma + MySQL. Features include CRUD operations for rooms, user registration/login, role-based access control, and payment simulation.",
+        "tech": ["C#", "Figma", "MySQL"],
+        "live": "#",
+        "source": "https://github.com/neihtran/HotelManagement"
+      },
+      {
+        "name": "Website Selling Technology Products",
+        "category": "Web Application",
+        "description": "Technology product e-commerce website using HTML, CSS, PHP Laravel, Bootstrap. Features include CRUD operations, user registration/login, role-based access control, and order simulation.",
+        "tech": ["HTML", "CSS", "JavaScript", "Bootstrap", "PHP/Laravel"],
+        "live": "#",
+        "source": "https://github.com/neihtran/final-assignment-HK2"
+      },
+      {
+        "name": "Annual Market",
+        "category": "Full-stack Application",
+        "description": "Three-party Marketplace platform connecting Buyers, Sellers and Delivery partners.",
+        "tech": ["Next.js", "Node.js", "Flutter", "MongoDB"],
+        "live": "#",
+        "source": "https://github.com/neihtran/ANNUAL-MARKET"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Get in touch",
+    "description": "Have a question, a collaboration proposal, or want to talk about tech? Don't hesitate to reach out!",
+    "form": {
+      "name": "Your name",
+      "email": "Your email",
+      "subject": "Subject",
+      "message": "Your message",
+      "send": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent! I'll get back to you soon.",
+      "error": "Something went wrong. Please try again."
+    },
+    "info": {
+      "location": "Da Nang, Vietnam",
+      "email": "thirnstar16@gmail.com",
+      "github": "github.com/neihtran",
+      "linkedin": "linkedin.com/in/neiht-ran",
+      "facebook": "facebook.com/neihT.1611"
+    }
+  },
+  "footer": {
+    "rights": "Made with",
+    "and": "&",
+    "love": "passion"
+  },
+  "stats": {
+    "projects": "Projects completed",
+    "learning": "Days of learning",
+    "cups": "Cups of coffee",
+    "hours": "Hours of code"
+  }
+}

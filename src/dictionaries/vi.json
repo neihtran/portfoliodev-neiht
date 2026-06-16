@@ -1,0 +1,116 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "about": "Giới thiệu",
+    "skills": "Kỹ năng",
+    "projects": "Dự án",
+    "contact": "Liên hệ"
+  },
+  "hero": {
+    "greeting": "Xin chào, tôi là",
+    "name": "Nguyễn Đức Thiện",
+    "role": "Full Stack Software Engineer",
+    "tagline": "Đam mê xây dựng những sản phẩm phần mềm hiện đại, sáng tạo và mang lại giá trị thực tiễn cho người dùng.",
+    "cta": "Xem dự án",
+    "ctaSecondary": "Liên hệ ngay",
+    "scrollHint": "Cuộn xuống"
+  },
+  "about": {
+    "title": "Giới thiệu",
+    "subtitle": "Tìm hiểu thêm về tôi",
+    "description": "Tôi là một Full Stack Software Engineer đam mê công nghệ, luôn tìm tòi và học hỏi những công nghệ mới. Đặc biệt quan tâm đến Java, JavaScript, Python, SQL và React. Đã hoàn thành các dự án thực tế và có kinh nghiệm làm việc nhóm hiệu quả. Mong muốn được phát triển sự nghiệp trong lĩnh vực phần mềm.",
+    "birthday": "Ngày sinh",
+    "age": "Tuổi",
+    "location": "Địa điểm",
+    "education": "Học vấn",
+    "degree": "Sinh viên Công nghệ Thông tin - VTC Academy",
+    "cvDownload": "Tải CV"
+  },
+  "skills": {
+    "title": "Kỹ năng",
+    "subtitle": "Những gì tôi biết",
+    "frontend": "Frontend Development",
+    "frontendDesc": "Xây dựng giao diện người dùng hiện đại, responsive với React, Next.js, Bootstrap và Flutter",
+    "backend": "Backend Development",
+    "backendDesc": "Phát triển API, xử lý dữ liệu và logic phía server với Java, Python và Node.js",
+    "tools": "Tools & Others",
+    "toolsDesc": "Sử dụng thành thạo các công cụ hỗ trợ phát triển và quản lý dự án",
+    "techItems": {
+      "html": "HTML5",
+      "css": "CSS3 / Tailwind",
+      "js": "JavaScript",
+      "ts": "TypeScript",
+      "react": "React / Next.js",
+      "git": "Git / GitHub",
+      "node": "Node.js",
+      "db": "SQL / MySQL",
+      "figma": "Figma",
+      "vscode": "VS Code"
+    }
+  },
+  "projects": {
+    "title": "Dự án",
+    "subtitle": "Những gì tôi đã làm",
+    "viewLive": "Xem live",
+    "viewSource": "Mã nguồn",
+    "items": [
+      {
+        "name": "Hotel Booking Application",
+        "category": "C# Desktop Application",
+        "description": "Ứng dụng đặt phòng khách sạn sử dụng C# + Figma + MySQL. Bao gồm các thao tác CRUD phòng, đăng ký/đăng nhập người dùng, kiểm soát truy cập theo vai trò và mô phỏng thanh toán.",
+        "tech": ["C#", "Figma", "MySQL"],
+        "live": "#",
+        "source": "https://github.com/neihtran/HotelManagement"
+      },
+      {
+        "name": "Website Selling Technology Products",
+        "category": "Web Application",
+        "description": "Trang web đặt hàng sử dụng HTML, CSS, PHP Laravel, Bootstrap. Bao gồm các thao tác CRUD, đăng ký/đăng nhập người dùng, kiểm soát truy cập theo vai trò và mô phỏng đặt hàng.",
+        "tech": ["HTML", "CSS", "JavaScript", "Bootstrap", "PHP/Laravel"],
+        "live": "#",
+        "source": "https://github.com/neihtran/final-assignment-HK2"
+      },
+      {
+        "name": "Annual Market",
+        "category": "Full-stack Application",
+        "description": "Nền tảng Marketplace kết nối ba bên: Người mua, Người bán và Người vận chuyển.",
+        "tech": ["Next.js", "Node.js", "Flutter", "MongoDB"],
+        "live": "#",
+        "source": "https://github.com/neihtran/ANNUAL-MARKET"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "subtitle": "Kết nối với tôi",
+    "description": "Bạn có câu hỏi, đề xuất hợp tác hoặc muốn trao đổi về công nghệ? Đừng ngại liên hệ với tôi!",
+    "form": {
+      "name": "Họ và tên",
+      "email": "Email",
+      "subject": "Chủ đề",
+      "message": "Nội dung tin nhắn",
+      "send": "Gửi tin nhắn",
+      "sending": "Đang gửi...",
+      "success": "Gửi thành công! Tôi sẽ phản hồi sớm nhất có thể.",
+      "error": "Có lỗi xảy ra. Vui lòng thử lại."
+    },
+    "info": {
+      "location": "Đà Nẵng, Việt Nam",
+      "email": "thirnstar16@gmail.com",
+      "github": "github.com/neihtran",
+      "linkedin": "linkedin.com/in/neiht-ran",
+      "facebook": "facebook.com/neihT.1611"
+    }
+  },
+  "footer": {
+    "rights": "Đã thực hiện với",
+    "and": "&",
+    "love": "sự đam mê"
+  },
+  "stats": {
+    "projects": "Dự án hoàn thành",
+    "learning": "Ngày học hỏi",
+    "cups": "Ly cà phê",
+    "hours": "Giờ code"
+  }
+}
